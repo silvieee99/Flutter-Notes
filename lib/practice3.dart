@@ -21,6 +21,7 @@ void main() {
   //Object jumping = Jumping();
   final jumping = Jumping();
   print(jumping.rh);
+
   //Extending a class
   final long_jump = Long_jump();
   print(long_jump.kkk);
@@ -81,6 +82,6 @@ Base class - Can create objects, Cannot be implemented but can only be extended
 //base class Animal{}
 Interface Class -  It can be constructed, can only be implemented, not extended
 Abstract Interface class Animal{}
-Mixin class-
+Mixin class- you can use with keyword with this
 mixin class Animal{}
 */

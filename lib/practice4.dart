@@ -1,6 +1,6 @@
 //abstract class Creature {}
 sealed class Creature {}
-//Sealed class is similar to abstract class because it cannot be constructed, but final class can be coonstructed
+//Sealed class is similar to abstract class because it cannot be constructed, but final class can be constructed
 
 class Human implements Creature {}
 
@@ -41,6 +41,8 @@ void main() {
     Students('Adam', 10),
     Students('Bill', 40),
     charlesStudent,
+    charlesStudent,
+    charlesStudent,
   ];
   print(studentss);
   print(studentss[2].studentNames);
@@ -60,7 +62,7 @@ void main() {
   //FILTER STUDENTS WHO SCORED ABOVE 20
   // 1. Create an empty list where they will be stored
   // 2. Run a for loop
-  // 3. Check if student gradr is more than 20
+  // 3. Check if student grade is more than 20
   // 4. If true, Add student to new list
   // 5. print list outside of the for loop
   /* List<Students> filteredStudents = [];
@@ -82,6 +84,19 @@ void main() {
     (student) => student.testScores >= 20,
   );
   print(filteredStudents.toList());
+  //You can reverse the order of the list
+  print(studentss.reversed.toList());
+  //how to convert an existing List to a set
+  print(studentss.toSet());
+
+  //A SET REMOVES ALL THE DUPLICATE ELEMENT IN A LIST
+  /*Set<Students> studentss = {
+    Students('Adam', 10),
+    Students('Bill', 40),
+    charlesStudent,
+    charlesStudent,
+    charlesStudent,
+  };*/
 }
 
 //Using generics (<>)with a class
